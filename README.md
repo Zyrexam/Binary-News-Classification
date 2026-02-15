@@ -28,33 +28,6 @@ The system employs **TF-IDF feature extraction** combined with three distinct ma
 
 ---
 
-## 📂 Repository Structure
-
-```
-Problem_4/
-│
-├── B22CS035_Prob4.py                    # Main classification implementation
-├── BBC_news_dataset.csv                 # Dataset (from Kaggle BBC News Classification)
-├── plots/                               # Visualizations (PDF format)
-│   ├── Accuracy_Comparison.pdf
-│   ├── Best_Model_F1_Comparison.pdf
-│   ├── Combined_Metrics_Comparison.pdf
-│   ├── Confusion_Matrices.pdf
-│   ├── Metrics_Across_Models.pdf
-│   ├── Model_F1_Comparison.pdf
-│   ├── Model_Precision_Comparison.pdf
-│   ├── Model_Recall_Comparison.pdf
-│   ├── Performance_Heatmap.pdf
-│   ├── Performance_Trend.pdf
-│   └── Summary_Table.pdf
-├── plots.ipynb                          # Jupyter notebook for plot generation
-├── FinalReport_CORRECTED.pdf            # Comprehensive academic report
-├── README.md                            # This file
-└── .gitignore                           # Git ignore file
-```
-
----
-
 ## 📊 Dataset
 
 
@@ -210,24 +183,6 @@ For detailed analysis including:
 - Limitations and future work
 - Academic citations
 
-See: **FinalReport.pdf**
+See: **B22CS035_prob4.pdf**
 
 ---
-
-## 🔍 Key Findings
-
-1. ✅ **All models perform excellently** with F1-Scores exceeding 97%
-2. ✅ **Linear SVM is optimal** for this task with 99.43% F1-Score
-3. ✅ **Strong generalization** demonstrated by small train-test gaps (<4%)
-4. ✅ **Perfect recall achieved** by both Naive Bayes and SVM for Politics articles
-5. ✅ **Balanced performance** across both Sports and Politics categories
-
----
-
-## ⚠️ Limitations
-
-1. **TF-IDF limitations:** Ignores word order, semantic relationships, and context
-2. **Binary classification:** Limited to two classes; multi-class would require modifications
-3. **Default hyperparameters:** Used default model configurations without extensive tuning
-4. **Feature reduction:** Limiting to 5,000 features may exclude some discriminative rare terms
-5. **Dataset size:** Results based on 970 articles; performance may vary on larger datasets
