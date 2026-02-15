@@ -1,4 +1,4 @@
-# 📰 Sports vs Politics Text Classification
+#  Sports vs Politics Text Classification
 
 **Binary News Article Classification using TF-IDF and Machine Learning**
 
@@ -7,7 +7,7 @@ Natural Language Understanding – Assignment 1
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project implements a binary text classification system that automatically classifies news articles into two categories:
 
@@ -16,7 +16,7 @@ This project implements a binary text classification system that automatically c
 
 The system employs **TF-IDF feature extraction** combined with three distinct machine learning classifiers to achieve near-perfect classification accuracy.
 
-### 🎯 Key Results
+###  Key Results
 
 | Model | Accuracy | Precision | Recall | F1-Score |
 |-------|----------|-----------|--------|----------|
@@ -24,14 +24,14 @@ The system employs **TF-IDF feature extraction** combined with three distinct ma
 | Logistic Regression | 98.45% | 100.0% | 96.55% | 98.25% |
 | **Linear SVM** | **99.48%** | **98.86%** | **100.0%** | **99.43%** |
 
-🏆 **Best Model: Linear SVM with 99.48% accuracy**
+ **Best Model: Linear SVM with 99.48% accuracy**
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 
-## 📊 Dataset Information
+##  Dataset Information
 
 - **Source:** Kaggle – BBC News Classification  
   https://www.kaggle.com/datasets/shineucc/bbc-news-dataset
@@ -62,7 +62,7 @@ The CSV file contains the following columns:
 
 ---
 
-## ⚙️ Methodology
+##  Methodology
 
 ### 1. Data Preprocessing
 
@@ -106,7 +106,7 @@ where:
 
 ---
 
-## 📊 Results & Analysis
+##  Results & Analysis
 
 ### Overall Performance Comparison
 
@@ -130,7 +130,7 @@ where:
 
 ---
 
-## 🚀 Installation & Usage
+##  Installation & Usage
 
 ### Requirements
 
@@ -174,7 +174,7 @@ Best Performing Model: Linear SVM
 
 ---
 
-## 📖 Comprehensive Report
+##  Comprehensive Report
 
 For detailed analysis including:
 - Complete methodology
